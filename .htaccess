@@ -1,0 +1,6 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<FilesMatch "(?i)^(config\.php|bootstrap\.php|layout\.php|auth_init\.php|database\.sql|readme\.md|dockerfile|docker-compose\.yml|project\.ini|\.ht.*)$">
+    Require all denied
+</FilesMatch>
